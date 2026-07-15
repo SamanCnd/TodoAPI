@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="Tod.Api/Tod.Api.csproj" />
+  </Folder>
+</Solution>
